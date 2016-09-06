@@ -1,4 +1,4 @@
-# Required code conventions for the MUDscape project
+# Required code conventions for MUDscape
 
 ***
 
